@@ -58,6 +58,7 @@ use problem::{
     pandigital_prime::PandigitalPrimeProblem,
     pandigital_products::PandigitalProductsProblem,
     passcode_derivation::PasscodeDerivationProblem,
+    chocolate_covered_candy::ChocolateCoveredCandyProblem,
     path_sum_four_ways::PathSumFourWaysProblem,
     path_sum_three_ways::PathSumThreeWaysProblem,
     path_sum_two_ways::PathSumTwoWaysProblem,
@@ -268,6 +269,7 @@ fn main() {
                 Box::new(HyperexponentiationProblem {}),
                 Box::new(ConcealedSquaresProblem {}),
                 Box::new(SumOfSquaresOfDivisorsProblem {}),
+                Box::new(ChocolateCoveredCandyProblem {}),
                 Box::new(Problem500 {})
             ];
 

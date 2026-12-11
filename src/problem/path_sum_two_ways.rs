@@ -1,4 +1,4 @@
-use std::{collections::BinaryHeap, i32};
+use std::{collections::BinaryHeap};
 use super::Problem;
 
 const GRID_DIM: usize = 80;

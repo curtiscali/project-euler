@@ -28,6 +28,7 @@ pub mod pandigital_prime;
 pub mod self_powers;
 pub mod names_scores;
 pub mod circular_primes;
+pub mod chocolate_covered_candy;
 pub mod triangular_pentagonal_hexagonal;
 pub mod integer_right_triangles;
 pub mod permuted_multiples;
