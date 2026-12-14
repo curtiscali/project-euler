@@ -24,13 +24,12 @@ impl Problem for ChocolateCoveredCandyProblem {
     }
 
     fn solve(&self) -> String {
-        /// Volume of a uniform coat of thickness `t` around the spheroid
-        /// b^2 (x^2 + y^2) + a^2 z^2 = a^2 b^2
-        /// (a = equatorial semi-axis, b = polar semi-axis along z).
-
-        /// Shell = t*S + t^2*M + (4*pi/3)*t^3, where S is the surface area and
-        /// M the integral of mean curvature over the surface.
-        /// Solved with AI: https://claude.ai/chat/610f0e7d-b560-4c5c-b750-f6d4915cb80e
+        // Volume of a uniform coat of thickness `t` around the spheroid
+        // b^2 (x^2 + y^2) + a^2 z^2 = a^2 b^2
+        // (a = equatorial semi-axis, b = polar semi-axis along z).
+        // Shell = t*S + t^2*M + (4*pi/3)*t^3, where S is the surface area and
+        // M the integral of mean curvature over the surface.
+        // Solved with AI: https://claude.ai/chat/610f0e7d-b560-4c5c-b750-f6d4915cb80e
 
         let a: f64 = 3.0;
         let b: f64 = 1.0;

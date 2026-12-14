@@ -1,4 +1,3 @@
-use core::f64;
 use crate::{number_theory::to_digits, primes::primes_below};
 use super::Problem;
 

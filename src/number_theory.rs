@@ -1,4 +1,4 @@
-use std::{mem, ops::Mul};
+use std::{ops::Mul};
 use num::{integer::Roots, pow, BigInt, Integer, Num, Unsigned};
 
 const EPSILON: f64 = 1E-11;
@@ -39,8 +39,8 @@ pub fn fast_inverse_sqrt(n: f64) -> f64 {
     const MAGIC_U64: u64 = 0x5fe6ec85e7de30da;
     const THREEHALFS: f64 = 1.5;
     let x2 = n * 0.5;
-    let i = MAGIC_U64 - ( unsafe { mem::transmute::<_, u64>(n) } >> 1);
-    let y: f64 = unsafe { mem::transmute(i) };
+    let i = MAGIC_U64 - ( f64::to_bits(n) >> 1);
+    let y: f64 = f64::from_bits(i);
 
     return y * (THREEHALFS - (x2 * y * y));
 }
