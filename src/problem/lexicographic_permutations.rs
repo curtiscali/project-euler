@@ -55,6 +55,6 @@ impl Problem for LexicographicPermutationsProblem {
             perm_count += 1;
         }
 
-        return format!("{:?}", start_permutation);
+        return format!("{}", start_permutation.iter().map(|x| x.to_string()).collect::<Vec<String>>().join(""));
     }
 }
